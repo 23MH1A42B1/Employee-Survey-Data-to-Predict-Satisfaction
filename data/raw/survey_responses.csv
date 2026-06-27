@@ -1,0 +1,1001 @@
+employee_id,q_work_life_balance,q_manager_effectiveness,q_career_growth,overall_satisfaction,satisfaction_category,open_comment
+EMP0001,2.0,4.0,4.0,4.0,High,Great place to work!
+EMP0002,4.0,5.0,2.0,4.0,High,Great place to work!
+EMP0003,3.0,2.0,3.0,3.0,Medium,Average experience.
+EMP0004,3.0,4.0,3.0,3.0,Medium,Could be better.
+EMP0005,1.0,4.0,2.0,2.0,Low,Terrible management.
+EMP0006,4.0,4.0,4.0,4.0,High,Love my team.
+EMP0007,4.0,4.0,3.0,4.0,High,Great place to work!
+EMP0008,4.0,3.0,4.0,3.0,Medium,It's okay.
+EMP0009,2.0,4.0,2.0,3.0,Medium,
+EMP0010,4.0,3.0,5.0,4.0,High,Great place to work!
+EMP0011,3.0,2.0,2.0,3.0,Medium,It's okay.
+EMP0012,4.0,5.0,3.0,4.0,High,Great place to work!
+EMP0013,3.0,5.0,4.0,4.0,High,Love my team.
+EMP0014,3.0,4.0,3.0,3.0,Medium,Could be better.
+EMP0015,3.0,4.0,4.0,5.0,High,Great place to work!
+EMP0016,4.0,5.0,2.0,4.0,High,Love my team.
+EMP0017,1.0,4.0,5.0,4.0,High,
+EMP0018,,,3.0,4.0,High,Love my team.
+EMP0019,4.0,4.0,2.0,3.0,Medium,
+EMP0020,2.0,5.0,3.0,4.0,High,Good benefits.
+EMP0021,2.0,4.0,4.0,3.0,Medium,It's okay.
+EMP0022,,4.0,2.0,4.0,High,Love my team.
+EMP0023,5.0,3.0,2.0,4.0,High,
+EMP0024,3.0,4.0,3.0,4.0,High,Good benefits.
+EMP0025,1.0,3.0,2.0,2.0,Low,No work life balance.
+EMP0026,4.0,3.0,5.0,4.0,High,Love my team.
+EMP0027,,3.0,3.0,3.0,Medium,Could be better.
+EMP0028,2.0,3.0,4.0,3.0,Medium,Average experience.
+EMP0029,2.0,5.0,3.0,2.0,Low,Overworked and underpaid.
+EMP0030,4.0,5.0,2.0,4.0,High,Great place to work!
+EMP0031,3.0,5.0,3.0,3.0,Medium,
+EMP0032,,3.0,4.0,5.0,High,Great place to work!
+EMP0033,5.0,4.0,3.0,5.0,High,Good benefits.
+EMP0034,3.0,3.0,5.0,4.0,High,Good benefits.
+EMP0035,,3.0,4.0,3.0,Medium,Average experience.
+EMP0036,3.0,3.0,4.0,3.0,Medium,It's okay.
+EMP0037,3.0,5.0,3.0,5.0,High,
+EMP0038,3.0,3.0,2.0,4.0,High,Great place to work!
+EMP0039,3.0,5.0,2.0,4.0,High,
+EMP0040,4.0,4.0,3.0,5.0,High,Great place to work!
+EMP0041,3.0,5.0,4.0,4.0,High,Good benefits.
+EMP0042,3.0,2.0,1.0,2.0,Low,No work life balance.
+EMP0043,4.0,5.0,3.0,4.0,High,Love my team.
+EMP0044,1.0,5.0,3.0,3.0,Medium,It's okay.
+EMP0045,3.0,3.0,3.0,3.0,Medium,It's okay.
+EMP0046,3.0,5.0,5.0,4.0,High,Love my team.
+EMP0047,,4.0,4.0,3.0,Medium,Average experience.
+EMP0048,2.0,,5.0,3.0,Medium,It's okay.
+EMP0049,2.0,3.0,3.0,3.0,Medium,Could be better.
+EMP0050,4.0,3.0,4.0,4.0,High,Great place to work!
+EMP0051,3.0,5.0,5.0,4.0,High,
+EMP0052,2.0,4.0,5.0,4.0,High,Good benefits.
+EMP0053,3.0,5.0,2.0,3.0,Medium,
+EMP0054,3.0,3.0,3.0,3.0,Medium,Average experience.
+EMP0055,2.0,3.0,3.0,2.0,Low,Terrible management.
+EMP0056,,5.0,4.0,3.0,Medium,Average experience.
+EMP0057,4.0,2.0,4.0,3.0,Medium,Average experience.
+EMP0058,5.0,3.0,2.0,3.0,Medium,Could be better.
+EMP0059,4.0,4.0,3.0,4.0,High,Good benefits.
+EMP0060,2.0,4.0,1.0,2.0,Low,Overworked and underpaid.
+EMP0061,2.0,4.0,5.0,4.0,High,Love my team.
+EMP0062,3.0,4.0,3.0,3.0,Medium,Could be better.
+EMP0063,4.0,4.0,3.0,3.0,Medium,Could be better.
+EMP0064,1.0,5.0,3.0,4.0,High,
+EMP0065,,3.0,5.0,3.0,Medium,
+EMP0066,2.0,4.0,1.0,3.0,Medium,Average experience.
+EMP0067,4.0,5.0,3.0,4.0,High,Love my team.
+EMP0068,5.0,5.0,3.0,5.0,High,Good benefits.
+EMP0069,4.0,2.0,3.0,4.0,High,Great place to work!
+EMP0070,4.0,4.0,5.0,4.0,High,Love my team.
+EMP0071,4.0,2.0,2.0,2.0,Low,Overworked and underpaid.
+EMP0072,5.0,4.0,4.0,5.0,High,Good benefits.
+EMP0073,4.0,5.0,4.0,4.0,High,
+EMP0074,3.0,3.0,5.0,3.0,Medium,Average experience.
+EMP0075,5.0,3.0,2.0,4.0,High,Great place to work!
+EMP0076,4.0,5.0,2.0,4.0,High,Love my team.
+EMP0077,,2.0,5.0,3.0,Medium,Average experience.
+EMP0078,3.0,3.0,4.0,4.0,High,Love my team.
+EMP0079,3.0,4.0,1.0,3.0,Medium,
+EMP0080,4.0,3.0,3.0,3.0,Medium,
+EMP0081,4.0,4.0,4.0,4.0,High,
+EMP0082,1.0,,4.0,4.0,High,Love my team.
+EMP0083,3.0,,2.0,2.0,Low,No work life balance.
+EMP0084,5.0,4.0,1.0,3.0,Medium,Could be better.
+EMP0085,4.0,3.0,4.0,3.0,Medium,Could be better.
+EMP0086,4.0,4.0,2.0,3.0,Medium,Average experience.
+EMP0087,2.0,4.0,1.0,2.0,Low,
+EMP0088,4.0,4.0,1.0,4.0,High,
+EMP0089,5.0,3.0,4.0,4.0,High,Good benefits.
+EMP0090,3.0,,3.0,3.0,Medium,Could be better.
+EMP0091,3.0,3.0,3.0,3.0,Medium,Could be better.
+EMP0092,3.0,,5.0,4.0,High,
+EMP0093,2.0,3.0,4.0,2.0,Low,Overworked and underpaid.
+EMP0094,4.0,3.0,5.0,4.0,High,Great place to work!
+EMP0095,3.0,4.0,2.0,4.0,High,Great place to work!
+EMP0096,2.0,4.0,3.0,3.0,Medium,Could be better.
+EMP0097,2.0,5.0,1.0,4.0,High,Love my team.
+EMP0098,1.0,3.0,3.0,3.0,Medium,
+EMP0099,3.0,4.0,3.0,3.0,Medium,It's okay.
+EMP0100,5.0,4.0,4.0,4.0,High,
+EMP0101,4.0,,3.0,4.0,High,
+EMP0102,4.0,3.0,4.0,4.0,High,
+EMP0103,4.0,4.0,4.0,5.0,High,Good benefits.
+EMP0104,,4.0,5.0,3.0,Medium,It's okay.
+EMP0105,2.0,4.0,3.0,3.0,Medium,It's okay.
+EMP0106,4.0,2.0,2.0,3.0,Medium,Average experience.
+EMP0107,2.0,4.0,3.0,4.0,High,Good benefits.
+EMP0108,4.0,5.0,2.0,4.0,High,Great place to work!
+EMP0109,2.0,3.0,5.0,3.0,Medium,Average experience.
+EMP0110,3.0,3.0,3.0,3.0,Medium,
+EMP0111,4.0,4.0,3.0,5.0,High,Love my team.
+EMP0112,3.0,4.0,3.0,3.0,Medium,
+EMP0113,4.0,5.0,4.0,5.0,High,Great place to work!
+EMP0114,2.0,3.0,3.0,4.0,High,Good benefits.
+EMP0115,2.0,5.0,2.0,3.0,Medium,Could be better.
+EMP0116,2.0,,5.0,3.0,Medium,It's okay.
+EMP0117,4.0,4.0,2.0,4.0,High,Good benefits.
+EMP0118,4.0,4.0,3.0,4.0,High,Love my team.
+EMP0119,3.0,5.0,4.0,5.0,High,Love my team.
+EMP0120,3.0,5.0,1.0,3.0,Medium,Average experience.
+EMP0121,4.0,3.0,4.0,3.0,Medium,Could be better.
+EMP0122,3.0,5.0,2.0,3.0,Medium,It's okay.
+EMP0123,4.0,4.0,4.0,5.0,High,Good benefits.
+EMP0124,2.0,4.0,2.0,3.0,Medium,
+EMP0125,4.0,,4.0,4.0,High,Great place to work!
+EMP0126,1.0,4.0,5.0,3.0,Medium,It's okay.
+EMP0127,4.0,5.0,4.0,4.0,High,Good benefits.
+EMP0128,3.0,4.0,4.0,4.0,High,Good benefits.
+EMP0129,4.0,3.0,3.0,4.0,High,Love my team.
+EMP0130,3.0,3.0,3.0,4.0,High,Great place to work!
+EMP0131,2.0,4.0,5.0,3.0,Medium,Could be better.
+EMP0132,4.0,5.0,2.0,3.0,Medium,It's okay.
+EMP0133,4.0,4.0,2.0,3.0,Medium,It's okay.
+EMP0134,3.0,3.0,4.0,3.0,Medium,
+EMP0135,,5.0,2.0,5.0,High,Great place to work!
+EMP0136,3.0,4.0,2.0,4.0,High,Love my team.
+EMP0137,2.0,5.0,1.0,3.0,Medium,Could be better.
+EMP0138,4.0,4.0,3.0,4.0,High,
+EMP0139,2.0,4.0,3.0,3.0,Medium,Could be better.
+EMP0140,3.0,5.0,3.0,4.0,High,Good benefits.
+EMP0141,3.0,5.0,4.0,4.0,High,
+EMP0142,3.0,5.0,4.0,4.0,High,Love my team.
+EMP0143,2.0,5.0,3.0,3.0,Medium,Could be better.
+EMP0144,3.0,3.0,3.0,3.0,Medium,Average experience.
+EMP0145,5.0,3.0,4.0,4.0,High,
+EMP0146,,4.0,5.0,4.0,High,Good benefits.
+EMP0147,3.0,5.0,3.0,4.0,High,
+EMP0148,3.0,4.0,3.0,3.0,Medium,
+EMP0149,4.0,5.0,2.0,4.0,High,Great place to work!
+EMP0150,5.0,5.0,1.0,4.0,High,Love my team.
+EMP0151,5.0,3.0,4.0,4.0,High,Love my team.
+EMP0152,5.0,3.0,4.0,3.0,Medium,It's okay.
+EMP0153,4.0,4.0,4.0,4.0,High,Good benefits.
+EMP0154,1.0,4.0,3.0,3.0,Medium,It's okay.
+EMP0155,4.0,3.0,5.0,3.0,Medium,Could be better.
+EMP0156,4.0,5.0,3.0,4.0,High,Love my team.
+EMP0157,2.0,4.0,4.0,3.0,Medium,It's okay.
+EMP0158,5.0,4.0,3.0,4.0,High,Great place to work!
+EMP0159,3.0,2.0,2.0,3.0,Medium,It's okay.
+EMP0160,5.0,2.0,4.0,3.0,Medium,Could be better.
+EMP0161,3.0,4.0,4.0,4.0,High,Great place to work!
+EMP0162,3.0,2.0,4.0,4.0,High,Great place to work!
+EMP0163,3.0,5.0,3.0,3.0,Medium,Average experience.
+EMP0164,4.0,4.0,3.0,4.0,High,Great place to work!
+EMP0165,4.0,5.0,5.0,4.0,High,Love my team.
+EMP0166,4.0,5.0,5.0,5.0,High,Good benefits.
+EMP0167,,4.0,4.0,3.0,Medium,
+EMP0168,4.0,4.0,3.0,4.0,High,Love my team.
+EMP0169,5.0,5.0,4.0,4.0,High,Love my team.
+EMP0170,3.0,5.0,4.0,4.0,High,
+EMP0171,2.0,,3.0,2.0,Low,Terrible management.
+EMP0172,5.0,2.0,3.0,4.0,High,
+EMP0173,1.0,3.0,3.0,2.0,Low,
+EMP0174,4.0,4.0,1.0,4.0,High,Love my team.
+EMP0175,2.0,4.0,3.0,3.0,Medium,It's okay.
+EMP0176,5.0,5.0,3.0,5.0,High,Great place to work!
+EMP0177,2.0,3.0,5.0,3.0,Medium,
+EMP0178,3.0,1.0,3.0,2.0,Low,No work life balance.
+EMP0179,5.0,5.0,2.0,5.0,High,
+EMP0180,5.0,3.0,3.0,5.0,High,
+EMP0181,2.0,2.0,2.0,2.0,Low,
+EMP0182,3.0,4.0,4.0,4.0,High,Great place to work!
+EMP0183,5.0,5.0,4.0,5.0,High,Great place to work!
+EMP0184,3.0,4.0,4.0,3.0,Medium,It's okay.
+EMP0185,3.0,3.0,2.0,2.0,Low,
+EMP0186,2.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0187,5.0,3.0,2.0,3.0,Medium,It's okay.
+EMP0188,1.0,2.0,4.0,3.0,Medium,Could be better.
+EMP0189,2.0,,4.0,3.0,Medium,Could be better.
+EMP0190,4.0,4.0,4.0,4.0,High,Love my team.
+EMP0191,4.0,4.0,3.0,3.0,Medium,
+EMP0192,4.0,4.0,4.0,5.0,High,Love my team.
+EMP0193,1.0,3.0,5.0,2.0,Low,
+EMP0194,3.0,4.0,3.0,3.0,Medium,Could be better.
+EMP0195,4.0,2.0,3.0,3.0,Medium,Average experience.
+EMP0196,2.0,4.0,2.0,3.0,Medium,
+EMP0197,4.0,5.0,2.0,4.0,High,Love my team.
+EMP0198,3.0,,3.0,3.0,Medium,It's okay.
+EMP0199,5.0,,5.0,5.0,High,
+EMP0200,5.0,4.0,3.0,4.0,High,Great place to work!
+EMP0201,,5.0,3.0,4.0,High,Great place to work!
+EMP0202,3.0,3.0,3.0,3.0,Medium,It's okay.
+EMP0203,3.0,3.0,3.0,3.0,Medium,It's okay.
+EMP0204,3.0,,4.0,2.0,Low,Terrible management.
+EMP0205,3.0,4.0,1.0,3.0,Medium,Could be better.
+EMP0206,3.0,,5.0,5.0,High,
+EMP0207,2.0,4.0,2.0,2.0,Low,
+EMP0208,2.0,4.0,4.0,3.0,Medium,
+EMP0209,4.0,4.0,2.0,3.0,Medium,Could be better.
+EMP0210,3.0,4.0,4.0,4.0,High,
+EMP0211,3.0,3.0,4.0,3.0,Medium,It's okay.
+EMP0212,2.0,5.0,4.0,4.0,High,Love my team.
+EMP0213,3.0,,2.0,3.0,Medium,
+EMP0214,4.0,4.0,3.0,4.0,High,Great place to work!
+EMP0215,3.0,3.0,2.0,2.0,Low,
+EMP0216,4.0,5.0,3.0,4.0,High,Good benefits.
+EMP0217,3.0,4.0,4.0,4.0,High,
+EMP0218,3.0,3.0,4.0,3.0,Medium,Average experience.
+EMP0219,3.0,5.0,3.0,3.0,Medium,
+EMP0220,3.0,3.0,2.0,4.0,High,
+EMP0221,2.0,3.0,4.0,2.0,Low,Terrible management.
+EMP0222,3.0,3.0,3.0,4.0,High,Love my team.
+EMP0223,3.0,2.0,1.0,2.0,Low,No work life balance.
+EMP0224,5.0,4.0,4.0,4.0,High,Love my team.
+EMP0225,3.0,2.0,3.0,3.0,Medium,It's okay.
+EMP0226,3.0,3.0,5.0,3.0,Medium,It's okay.
+EMP0227,3.0,2.0,2.0,2.0,Low,No work life balance.
+EMP0228,,4.0,1.0,2.0,Low,Overworked and underpaid.
+EMP0229,4.0,4.0,4.0,3.0,Medium,It's okay.
+EMP0230,2.0,,4.0,3.0,Medium,
+EMP0231,2.0,3.0,1.0,2.0,Low,Terrible management.
+EMP0232,3.0,3.0,2.0,3.0,Medium,It's okay.
+EMP0233,3.0,4.0,5.0,3.0,Medium,It's okay.
+EMP0234,2.0,3.0,3.0,3.0,Medium,Could be better.
+EMP0235,,4.0,4.0,4.0,High,Great place to work!
+EMP0236,2.0,3.0,2.0,3.0,Medium,It's okay.
+EMP0237,3.0,4.0,1.0,3.0,Medium,Could be better.
+EMP0238,4.0,5.0,3.0,3.0,Medium,
+EMP0239,1.0,4.0,3.0,4.0,High,Great place to work!
+EMP0240,3.0,3.0,3.0,3.0,Medium,Could be better.
+EMP0241,3.0,4.0,3.0,3.0,Medium,It's okay.
+EMP0242,3.0,4.0,4.0,4.0,High,Great place to work!
+EMP0243,3.0,4.0,3.0,4.0,High,
+EMP0244,4.0,,2.0,3.0,Medium,Average experience.
+EMP0245,4.0,4.0,4.0,5.0,High,Good benefits.
+EMP0246,2.0,4.0,1.0,3.0,Medium,Could be better.
+EMP0247,3.0,3.0,1.0,2.0,Low,No work life balance.
+EMP0248,4.0,3.0,4.0,3.0,Medium,Could be better.
+EMP0249,4.0,2.0,4.0,4.0,High,Good benefits.
+EMP0250,5.0,2.0,3.0,2.0,Low,
+EMP0251,,3.0,2.0,3.0,Medium,Could be better.
+EMP0252,1.0,4.0,2.0,2.0,Low,No work life balance.
+EMP0253,3.0,3.0,3.0,3.0,Medium,
+EMP0254,2.0,4.0,1.0,2.0,Low,No work life balance.
+EMP0255,3.0,4.0,2.0,3.0,Medium,It's okay.
+EMP0256,4.0,2.0,4.0,3.0,Medium,It's okay.
+EMP0257,4.0,4.0,5.0,4.0,High,
+EMP0258,4.0,5.0,3.0,5.0,High,Great place to work!
+EMP0259,3.0,3.0,4.0,4.0,High,Great place to work!
+EMP0260,3.0,4.0,1.0,2.0,Low,Terrible management.
+EMP0261,2.0,3.0,4.0,4.0,High,Good benefits.
+EMP0262,3.0,4.0,2.0,3.0,Medium,Could be better.
+EMP0263,5.0,3.0,4.0,4.0,High,Good benefits.
+EMP0264,3.0,2.0,3.0,3.0,Medium,It's okay.
+EMP0265,4.0,3.0,5.0,3.0,Medium,Could be better.
+EMP0266,4.0,4.0,2.0,4.0,High,Good benefits.
+EMP0267,2.0,,4.0,3.0,Medium,Average experience.
+EMP0268,2.0,3.0,3.0,2.0,Low,Terrible management.
+EMP0269,4.0,3.0,3.0,3.0,Medium,
+EMP0270,4.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0271,3.0,4.0,2.0,2.0,Low,Overworked and underpaid.
+EMP0272,2.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0273,3.0,3.0,3.0,2.0,Low,Overworked and underpaid.
+EMP0274,5.0,5.0,3.0,4.0,High,Love my team.
+EMP0275,2.0,3.0,3.0,3.0,Medium,Average experience.
+EMP0276,2.0,4.0,4.0,4.0,High,Great place to work!
+EMP0277,4.0,5.0,4.0,4.0,High,Great place to work!
+EMP0278,4.0,4.0,2.0,4.0,High,Love my team.
+EMP0279,2.0,4.0,4.0,4.0,High,Good benefits.
+EMP0280,3.0,3.0,2.0,3.0,Medium,Average experience.
+EMP0281,5.0,5.0,4.0,5.0,High,Love my team.
+EMP0282,2.0,2.0,4.0,2.0,Low,No work life balance.
+EMP0283,4.0,3.0,1.0,3.0,Medium,Could be better.
+EMP0284,3.0,3.0,3.0,3.0,Medium,Average experience.
+EMP0285,2.0,5.0,3.0,3.0,Medium,
+EMP0286,5.0,4.0,2.0,4.0,High,Good benefits.
+EMP0287,2.0,3.0,5.0,3.0,Medium,It's okay.
+EMP0288,2.0,3.0,2.0,2.0,Low,Overworked and underpaid.
+EMP0289,4.0,3.0,2.0,2.0,Low,
+EMP0290,3.0,3.0,3.0,3.0,Medium,Average experience.
+EMP0291,5.0,5.0,4.0,5.0,High,Great place to work!
+EMP0292,2.0,2.0,3.0,2.0,Low,Overworked and underpaid.
+EMP0293,4.0,5.0,5.0,5.0,High,Good benefits.
+EMP0294,1.0,,4.0,3.0,Medium,Could be better.
+EMP0295,3.0,5.0,1.0,4.0,High,Good benefits.
+EMP0296,2.0,3.0,3.0,2.0,Low,Terrible management.
+EMP0297,3.0,4.0,3.0,3.0,Medium,
+EMP0298,3.0,2.0,4.0,3.0,Medium,
+EMP0299,1.0,3.0,1.0,2.0,Low,Overworked and underpaid.
+EMP0300,4.0,4.0,5.0,4.0,High,Great place to work!
+EMP0301,2.0,5.0,4.0,4.0,High,Great place to work!
+EMP0302,3.0,3.0,3.0,3.0,Medium,Could be better.
+EMP0303,3.0,,5.0,4.0,High,Great place to work!
+EMP0304,1.0,4.0,5.0,2.0,Low,No work life balance.
+EMP0305,3.0,2.0,4.0,3.0,Medium,Could be better.
+EMP0306,3.0,4.0,4.0,3.0,Medium,
+EMP0307,4.0,3.0,3.0,3.0,Medium,Could be better.
+EMP0308,5.0,4.0,3.0,5.0,High,Great place to work!
+EMP0309,3.0,3.0,3.0,3.0,Medium,Average experience.
+EMP0310,4.0,3.0,2.0,3.0,Medium,Average experience.
+EMP0311,3.0,4.0,2.0,2.0,Low,Overworked and underpaid.
+EMP0312,4.0,4.0,2.0,4.0,High,Good benefits.
+EMP0313,4.0,3.0,3.0,3.0,Medium,Could be better.
+EMP0314,3.0,3.0,1.0,2.0,Low,Terrible management.
+EMP0315,3.0,4.0,3.0,3.0,Medium,It's okay.
+EMP0316,2.0,5.0,3.0,4.0,High,Good benefits.
+EMP0317,5.0,,3.0,5.0,High,
+EMP0318,5.0,,3.0,5.0,High,Love my team.
+EMP0319,3.0,2.0,5.0,3.0,Medium,Could be better.
+EMP0320,4.0,4.0,5.0,4.0,High,Love my team.
+EMP0321,1.0,3.0,2.0,2.0,Low,Terrible management.
+EMP0322,3.0,2.0,3.0,3.0,Medium,
+EMP0323,3.0,,2.0,3.0,Medium,It's okay.
+EMP0324,3.0,5.0,2.0,4.0,High,Love my team.
+EMP0325,3.0,5.0,2.0,4.0,High,Good benefits.
+EMP0326,3.0,4.0,4.0,3.0,Medium,
+EMP0327,3.0,2.0,2.0,3.0,Medium,Could be better.
+EMP0328,4.0,4.0,4.0,4.0,High,Good benefits.
+EMP0329,3.0,4.0,4.0,3.0,Medium,Could be better.
+EMP0330,1.0,4.0,5.0,3.0,Medium,It's okay.
+EMP0331,2.0,2.0,2.0,2.0,Low,
+EMP0332,4.0,3.0,4.0,4.0,High,Great place to work!
+EMP0333,1.0,4.0,4.0,3.0,Medium,
+EMP0334,3.0,4.0,3.0,3.0,Medium,Could be better.
+EMP0335,3.0,2.0,2.0,2.0,Low,Terrible management.
+EMP0336,5.0,4.0,5.0,5.0,High,
+EMP0337,3.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0338,4.0,5.0,4.0,5.0,High,Good benefits.
+EMP0339,2.0,4.0,2.0,3.0,Medium,Could be better.
+EMP0340,1.0,4.0,2.0,2.0,Low,Terrible management.
+EMP0341,2.0,3.0,3.0,2.0,Low,Overworked and underpaid.
+EMP0342,1.0,2.0,3.0,1.0,Low,Terrible management.
+EMP0343,4.0,3.0,2.0,4.0,High,
+EMP0344,3.0,5.0,3.0,5.0,High,Good benefits.
+EMP0345,2.0,5.0,1.0,3.0,Medium,Average experience.
+EMP0346,1.0,5.0,2.0,3.0,Medium,It's okay.
+EMP0347,4.0,4.0,4.0,5.0,High,Good benefits.
+EMP0348,4.0,4.0,4.0,4.0,High,Good benefits.
+EMP0349,2.0,3.0,3.0,3.0,Medium,
+EMP0350,1.0,4.0,2.0,2.0,Low,No work life balance.
+EMP0351,2.0,5.0,2.0,4.0,High,Great place to work!
+EMP0352,4.0,3.0,3.0,3.0,Medium,It's okay.
+EMP0353,3.0,5.0,4.0,3.0,Medium,Average experience.
+EMP0354,4.0,3.0,4.0,3.0,Medium,Could be better.
+EMP0355,,5.0,3.0,4.0,High,Good benefits.
+EMP0356,1.0,2.0,2.0,1.0,Low,Overworked and underpaid.
+EMP0357,3.0,4.0,4.0,3.0,Medium,It's okay.
+EMP0358,3.0,3.0,2.0,3.0,Medium,
+EMP0359,3.0,2.0,3.0,3.0,Medium,Average experience.
+EMP0360,1.0,4.0,5.0,2.0,Low,No work life balance.
+EMP0361,4.0,5.0,4.0,5.0,High,
+EMP0362,,3.0,3.0,3.0,Medium,It's okay.
+EMP0363,2.0,2.0,2.0,2.0,Low,
+EMP0364,2.0,4.0,3.0,3.0,Medium,Could be better.
+EMP0365,3.0,4.0,4.0,4.0,High,Good benefits.
+EMP0366,2.0,4.0,3.0,3.0,Medium,It's okay.
+EMP0367,4.0,5.0,5.0,5.0,High,
+EMP0368,5.0,4.0,5.0,4.0,High,Great place to work!
+EMP0369,3.0,5.0,5.0,5.0,High,Love my team.
+EMP0370,,4.0,4.0,5.0,High,Good benefits.
+EMP0371,3.0,3.0,4.0,4.0,High,
+EMP0372,3.0,2.0,5.0,4.0,High,Great place to work!
+EMP0373,4.0,4.0,4.0,4.0,High,Good benefits.
+EMP0374,,3.0,3.0,3.0,Medium,Average experience.
+EMP0375,3.0,,3.0,4.0,High,Great place to work!
+EMP0376,2.0,4.0,3.0,4.0,High,Good benefits.
+EMP0377,5.0,3.0,2.0,4.0,High,Good benefits.
+EMP0378,4.0,4.0,3.0,4.0,High,
+EMP0379,4.0,4.0,5.0,5.0,High,Good benefits.
+EMP0380,3.0,5.0,1.0,3.0,Medium,
+EMP0381,3.0,5.0,5.0,3.0,Medium,Average experience.
+EMP0382,2.0,5.0,5.0,4.0,High,Love my team.
+EMP0383,3.0,4.0,3.0,4.0,High,Love my team.
+EMP0384,5.0,4.0,4.0,5.0,High,
+EMP0385,3.0,5.0,3.0,4.0,High,
+EMP0386,3.0,2.0,5.0,4.0,High,Love my team.
+EMP0387,2.0,3.0,4.0,2.0,Low,No work life balance.
+EMP0388,3.0,3.0,2.0,3.0,Medium,
+EMP0389,4.0,4.0,4.0,4.0,High,Great place to work!
+EMP0390,3.0,5.0,3.0,4.0,High,Good benefits.
+EMP0391,4.0,,3.0,3.0,Medium,Average experience.
+EMP0392,2.0,1.0,2.0,2.0,Low,Terrible management.
+EMP0393,2.0,3.0,5.0,3.0,Medium,
+EMP0394,2.0,5.0,4.0,4.0,High,Good benefits.
+EMP0395,1.0,4.0,2.0,2.0,Low,
+EMP0396,1.0,4.0,2.0,2.0,Low,
+EMP0397,,4.0,3.0,3.0,Medium,
+EMP0398,3.0,3.0,4.0,3.0,Medium,Could be better.
+EMP0399,5.0,4.0,3.0,4.0,High,
+EMP0400,4.0,3.0,5.0,4.0,High,Love my team.
+EMP0401,4.0,5.0,4.0,4.0,High,Great place to work!
+EMP0402,5.0,4.0,4.0,4.0,High,Good benefits.
+EMP0403,3.0,3.0,4.0,4.0,High,Good benefits.
+EMP0404,5.0,3.0,2.0,3.0,Medium,It's okay.
+EMP0405,2.0,4.0,3.0,3.0,Medium,Could be better.
+EMP0406,3.0,4.0,4.0,5.0,High,Good benefits.
+EMP0407,4.0,,3.0,4.0,High,Love my team.
+EMP0408,2.0,4.0,4.0,3.0,Medium,Could be better.
+EMP0409,3.0,3.0,3.0,3.0,Medium,Could be better.
+EMP0410,3.0,5.0,2.0,3.0,Medium,It's okay.
+EMP0411,3.0,4.0,3.0,3.0,Medium,It's okay.
+EMP0412,2.0,5.0,4.0,5.0,High,Love my team.
+EMP0413,5.0,3.0,2.0,3.0,Medium,
+EMP0414,1.0,4.0,3.0,2.0,Low,Overworked and underpaid.
+EMP0415,3.0,4.0,2.0,2.0,Low,
+EMP0416,3.0,2.0,5.0,3.0,Medium,
+EMP0417,2.0,5.0,3.0,4.0,High,Love my team.
+EMP0418,3.0,5.0,5.0,4.0,High,
+EMP0419,,3.0,5.0,3.0,Medium,
+EMP0420,3.0,3.0,3.0,4.0,High,
+EMP0421,2.0,4.0,2.0,4.0,High,Love my team.
+EMP0422,5.0,4.0,1.0,4.0,High,Love my team.
+EMP0423,4.0,4.0,1.0,2.0,Low,Overworked and underpaid.
+EMP0424,3.0,4.0,2.0,3.0,Medium,It's okay.
+EMP0425,5.0,4.0,5.0,4.0,High,
+EMP0426,2.0,5.0,3.0,3.0,Medium,Could be better.
+EMP0427,3.0,4.0,4.0,4.0,High,Love my team.
+EMP0428,4.0,3.0,1.0,4.0,High,
+EMP0429,1.0,5.0,2.0,3.0,Medium,It's okay.
+EMP0430,5.0,5.0,4.0,5.0,High,Love my team.
+EMP0431,4.0,5.0,4.0,5.0,High,Great place to work!
+EMP0432,4.0,,3.0,4.0,High,
+EMP0433,,4.0,4.0,3.0,Medium,Could be better.
+EMP0434,3.0,2.0,5.0,3.0,Medium,
+EMP0435,3.0,,3.0,3.0,Medium,Average experience.
+EMP0436,4.0,3.0,3.0,4.0,High,
+EMP0437,2.0,5.0,3.0,3.0,Medium,
+EMP0438,5.0,,5.0,4.0,High,
+EMP0439,5.0,2.0,1.0,3.0,Medium,Could be better.
+EMP0440,4.0,3.0,4.0,4.0,High,
+EMP0441,4.0,2.0,3.0,4.0,High,
+EMP0442,3.0,5.0,4.0,4.0,High,Good benefits.
+EMP0443,4.0,2.0,2.0,2.0,Low,Terrible management.
+EMP0444,2.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0445,4.0,2.0,4.0,4.0,High,
+EMP0446,2.0,3.0,5.0,2.0,Low,Terrible management.
+EMP0447,4.0,5.0,4.0,4.0,High,Good benefits.
+EMP0448,,,2.0,2.0,Low,
+EMP0449,2.0,3.0,3.0,2.0,Low,Overworked and underpaid.
+EMP0450,3.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0451,3.0,4.0,1.0,3.0,Medium,Could be better.
+EMP0452,2.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0453,1.0,2.0,4.0,1.0,Low,No work life balance.
+EMP0454,2.0,4.0,2.0,3.0,Medium,Average experience.
+EMP0455,4.0,1.0,4.0,2.0,Low,Overworked and underpaid.
+EMP0456,1.0,3.0,4.0,3.0,Medium,Could be better.
+EMP0457,5.0,3.0,2.0,3.0,Medium,Could be better.
+EMP0458,2.0,4.0,3.0,3.0,Medium,Could be better.
+EMP0459,3.0,4.0,5.0,4.0,High,
+EMP0460,5.0,2.0,4.0,4.0,High,Love my team.
+EMP0461,,3.0,3.0,3.0,Medium,Could be better.
+EMP0462,3.0,4.0,3.0,3.0,Medium,It's okay.
+EMP0463,3.0,4.0,3.0,4.0,High,
+EMP0464,2.0,3.0,3.0,2.0,Low,
+EMP0465,2.0,3.0,1.0,2.0,Low,No work life balance.
+EMP0466,2.0,4.0,5.0,4.0,High,
+EMP0467,3.0,3.0,3.0,3.0,Medium,
+EMP0468,4.0,4.0,4.0,3.0,Medium,It's okay.
+EMP0469,5.0,5.0,3.0,5.0,High,Love my team.
+EMP0470,3.0,2.0,2.0,3.0,Medium,
+EMP0471,3.0,2.0,3.0,2.0,Low,
+EMP0472,5.0,5.0,1.0,4.0,High,Great place to work!
+EMP0473,2.0,3.0,5.0,4.0,High,
+EMP0474,3.0,,2.0,3.0,Medium,
+EMP0475,3.0,3.0,2.0,3.0,Medium,It's okay.
+EMP0476,4.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0477,3.0,5.0,5.0,4.0,High,Good benefits.
+EMP0478,4.0,5.0,3.0,5.0,High,
+EMP0479,1.0,5.0,2.0,3.0,Medium,
+EMP0480,2.0,2.0,5.0,2.0,Low,Terrible management.
+EMP0481,2.0,,4.0,3.0,Medium,
+EMP0482,2.0,1.0,4.0,2.0,Low,Terrible management.
+EMP0483,3.0,3.0,4.0,4.0,High,Good benefits.
+EMP0484,4.0,5.0,5.0,5.0,High,
+EMP0485,2.0,4.0,5.0,3.0,Medium,
+EMP0486,4.0,4.0,2.0,3.0,Medium,It's okay.
+EMP0487,3.0,4.0,5.0,2.0,Low,
+EMP0488,3.0,3.0,4.0,2.0,Low,No work life balance.
+EMP0489,4.0,4.0,4.0,3.0,Medium,
+EMP0490,4.0,5.0,1.0,4.0,High,Love my team.
+EMP0491,3.0,2.0,3.0,2.0,Low,
+EMP0492,3.0,4.0,2.0,3.0,Medium,Could be better.
+EMP0493,4.0,5.0,4.0,4.0,High,Great place to work!
+EMP0494,1.0,3.0,4.0,3.0,Medium,
+EMP0495,2.0,5.0,1.0,3.0,Medium,It's okay.
+EMP0496,3.0,5.0,3.0,3.0,Medium,It's okay.
+EMP0497,1.0,4.0,5.0,3.0,Medium,
+EMP0498,5.0,4.0,3.0,4.0,High,Love my team.
+EMP0499,2.0,3.0,4.0,3.0,Medium,
+EMP0500,3.0,4.0,4.0,4.0,High,Love my team.
+EMP0501,1.0,4.0,4.0,2.0,Low,Overworked and underpaid.
+EMP0502,3.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0503,2.0,3.0,2.0,2.0,Low,
+EMP0504,3.0,4.0,2.0,2.0,Low,No work life balance.
+EMP0505,3.0,5.0,4.0,4.0,High,Love my team.
+EMP0506,4.0,,3.0,4.0,High,
+EMP0507,2.0,5.0,3.0,4.0,High,Good benefits.
+EMP0508,3.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0509,4.0,5.0,3.0,4.0,High,
+EMP0510,3.0,4.0,4.0,3.0,Medium,Average experience.
+EMP0511,2.0,3.0,3.0,2.0,Low,
+EMP0512,2.0,4.0,2.0,2.0,Low,No work life balance.
+EMP0513,2.0,3.0,4.0,3.0,Medium,It's okay.
+EMP0514,4.0,3.0,3.0,3.0,Medium,
+EMP0515,5.0,4.0,3.0,4.0,High,Great place to work!
+EMP0516,4.0,4.0,5.0,4.0,High,Great place to work!
+EMP0517,2.0,3.0,3.0,2.0,Low,No work life balance.
+EMP0518,4.0,5.0,4.0,4.0,High,Love my team.
+EMP0519,2.0,4.0,2.0,3.0,Medium,It's okay.
+EMP0520,5.0,3.0,3.0,3.0,Medium,It's okay.
+EMP0521,1.0,2.0,4.0,2.0,Low,Overworked and underpaid.
+EMP0522,4.0,4.0,1.0,3.0,Medium,Could be better.
+EMP0523,3.0,3.0,3.0,3.0,Medium,Could be better.
+EMP0524,5.0,4.0,3.0,4.0,High,Great place to work!
+EMP0525,4.0,3.0,3.0,3.0,Medium,Could be better.
+EMP0526,1.0,2.0,4.0,2.0,Low,Terrible management.
+EMP0527,2.0,3.0,4.0,3.0,Medium,Could be better.
+EMP0528,3.0,3.0,5.0,3.0,Medium,
+EMP0529,5.0,4.0,2.0,3.0,Medium,It's okay.
+EMP0530,4.0,3.0,3.0,2.0,Low,Terrible management.
+EMP0531,2.0,5.0,3.0,4.0,High,
+EMP0532,2.0,2.0,2.0,3.0,Medium,Average experience.
+EMP0533,3.0,5.0,4.0,4.0,High,Good benefits.
+EMP0534,1.0,4.0,5.0,3.0,Medium,Could be better.
+EMP0535,3.0,5.0,3.0,4.0,High,Great place to work!
+EMP0536,5.0,4.0,4.0,5.0,High,Love my team.
+EMP0537,2.0,5.0,3.0,2.0,Low,No work life balance.
+EMP0538,4.0,3.0,2.0,3.0,Medium,It's okay.
+EMP0539,3.0,3.0,1.0,2.0,Low,Overworked and underpaid.
+EMP0540,4.0,5.0,2.0,4.0,High,Good benefits.
+EMP0541,3.0,4.0,2.0,4.0,High,
+EMP0542,2.0,4.0,5.0,3.0,Medium,
+EMP0543,3.0,5.0,3.0,3.0,Medium,Could be better.
+EMP0544,2.0,3.0,3.0,3.0,Medium,It's okay.
+EMP0545,3.0,4.0,4.0,4.0,High,Love my team.
+EMP0546,3.0,3.0,2.0,3.0,Medium,It's okay.
+EMP0547,3.0,,2.0,3.0,Medium,Average experience.
+EMP0548,3.0,4.0,3.0,4.0,High,Great place to work!
+EMP0549,2.0,2.0,4.0,3.0,Medium,It's okay.
+EMP0550,4.0,3.0,4.0,3.0,Medium,Average experience.
+EMP0551,1.0,5.0,3.0,3.0,Medium,
+EMP0552,5.0,5.0,3.0,5.0,High,Good benefits.
+EMP0553,3.0,4.0,4.0,4.0,High,Great place to work!
+EMP0554,2.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0555,2.0,4.0,2.0,3.0,Medium,It's okay.
+EMP0556,3.0,5.0,3.0,4.0,High,
+EMP0557,4.0,4.0,2.0,3.0,Medium,
+EMP0558,2.0,4.0,3.0,3.0,Medium,It's okay.
+EMP0559,2.0,5.0,3.0,3.0,Medium,
+EMP0560,2.0,3.0,5.0,4.0,High,Good benefits.
+EMP0561,3.0,5.0,3.0,4.0,High,
+EMP0562,2.0,2.0,2.0,3.0,Medium,Could be better.
+EMP0563,,5.0,3.0,4.0,High,
+EMP0564,4.0,3.0,4.0,3.0,Medium,Could be better.
+EMP0565,3.0,4.0,5.0,5.0,High,Good benefits.
+EMP0566,1.0,2.0,2.0,2.0,Low,
+EMP0567,4.0,3.0,1.0,3.0,Medium,
+EMP0568,2.0,3.0,4.0,2.0,Low,
+EMP0569,3.0,3.0,2.0,3.0,Medium,Average experience.
+EMP0570,3.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0571,2.0,5.0,3.0,3.0,Medium,Could be better.
+EMP0572,3.0,4.0,3.0,4.0,High,Great place to work!
+EMP0573,3.0,4.0,4.0,4.0,High,Good benefits.
+EMP0574,1.0,3.0,2.0,1.0,Low,
+EMP0575,2.0,3.0,3.0,3.0,Medium,Could be better.
+EMP0576,5.0,5.0,3.0,4.0,High,
+EMP0577,4.0,3.0,3.0,3.0,Medium,
+EMP0578,,5.0,3.0,4.0,High,Good benefits.
+EMP0579,,4.0,4.0,4.0,High,Great place to work!
+EMP0580,3.0,4.0,4.0,4.0,High,
+EMP0581,2.0,5.0,4.0,4.0,High,Good benefits.
+EMP0582,,5.0,4.0,5.0,High,Love my team.
+EMP0583,3.0,4.0,1.0,3.0,Medium,
+EMP0584,3.0,3.0,3.0,3.0,Medium,Could be better.
+EMP0585,1.0,4.0,4.0,2.0,Low,No work life balance.
+EMP0586,2.0,4.0,4.0,3.0,Medium,Average experience.
+EMP0587,4.0,5.0,2.0,4.0,High,Good benefits.
+EMP0588,3.0,4.0,2.0,4.0,High,Good benefits.
+EMP0589,4.0,4.0,3.0,4.0,High,Good benefits.
+EMP0590,1.0,5.0,4.0,3.0,Medium,It's okay.
+EMP0591,3.0,4.0,4.0,4.0,High,Love my team.
+EMP0592,2.0,4.0,3.0,3.0,Medium,It's okay.
+EMP0593,4.0,2.0,4.0,4.0,High,Love my team.
+EMP0594,3.0,1.0,3.0,2.0,Low,
+EMP0595,3.0,4.0,3.0,3.0,Medium,
+EMP0596,5.0,4.0,3.0,4.0,High,Love my team.
+EMP0597,2.0,3.0,4.0,1.0,Low,
+EMP0598,3.0,4.0,4.0,3.0,Medium,
+EMP0599,4.0,4.0,5.0,4.0,High,
+EMP0600,3.0,5.0,2.0,4.0,High,Great place to work!
+EMP0601,1.0,4.0,4.0,3.0,Medium,It's okay.
+EMP0602,3.0,3.0,3.0,2.0,Low,No work life balance.
+EMP0603,2.0,5.0,2.0,3.0,Medium,Could be better.
+EMP0604,2.0,4.0,3.0,3.0,Medium,
+EMP0605,2.0,4.0,3.0,3.0,Medium,Could be better.
+EMP0606,3.0,3.0,5.0,3.0,Medium,Average experience.
+EMP0607,5.0,3.0,3.0,4.0,High,Good benefits.
+EMP0608,2.0,4.0,2.0,3.0,Medium,
+EMP0609,4.0,4.0,4.0,4.0,High,Good benefits.
+EMP0610,1.0,4.0,1.0,2.0,Low,
+EMP0611,3.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0612,3.0,2.0,3.0,3.0,Medium,Average experience.
+EMP0613,3.0,3.0,4.0,4.0,High,
+EMP0614,2.0,5.0,4.0,4.0,High,Good benefits.
+EMP0615,3.0,4.0,3.0,4.0,High,Good benefits.
+EMP0616,4.0,4.0,3.0,4.0,High,Good benefits.
+EMP0617,3.0,5.0,2.0,4.0,High,Love my team.
+EMP0618,3.0,3.0,2.0,3.0,Medium,It's okay.
+EMP0619,3.0,2.0,4.0,4.0,High,Love my team.
+EMP0620,4.0,4.0,2.0,4.0,High,Good benefits.
+EMP0621,,3.0,3.0,3.0,Medium,It's okay.
+EMP0622,4.0,3.0,2.0,4.0,High,Love my team.
+EMP0623,1.0,4.0,4.0,3.0,Medium,Could be better.
+EMP0624,1.0,4.0,5.0,3.0,Medium,Could be better.
+EMP0625,3.0,4.0,2.0,4.0,High,
+EMP0626,3.0,4.0,1.0,3.0,Medium,Average experience.
+EMP0627,2.0,5.0,3.0,3.0,Medium,Average experience.
+EMP0628,,3.0,3.0,4.0,High,Great place to work!
+EMP0629,4.0,4.0,3.0,4.0,High,Love my team.
+EMP0630,4.0,3.0,3.0,3.0,Medium,Average experience.
+EMP0631,2.0,3.0,3.0,3.0,Medium,Could be better.
+EMP0632,3.0,3.0,4.0,3.0,Medium,Average experience.
+EMP0633,2.0,3.0,4.0,2.0,Low,Terrible management.
+EMP0634,5.0,4.0,1.0,4.0,High,Good benefits.
+EMP0635,2.0,5.0,3.0,3.0,Medium,It's okay.
+EMP0636,2.0,3.0,3.0,2.0,Low,Terrible management.
+EMP0637,3.0,3.0,2.0,3.0,Medium,Average experience.
+EMP0638,5.0,4.0,5.0,4.0,High,Great place to work!
+EMP0639,3.0,4.0,2.0,2.0,Low,Overworked and underpaid.
+EMP0640,2.0,4.0,3.0,4.0,High,Good benefits.
+EMP0641,5.0,,4.0,5.0,High,Love my team.
+EMP0642,3.0,1.0,2.0,3.0,Medium,
+EMP0643,2.0,1.0,1.0,1.0,Low,Overworked and underpaid.
+EMP0644,,3.0,3.0,2.0,Low,Overworked and underpaid.
+EMP0645,4.0,5.0,4.0,5.0,High,Good benefits.
+EMP0646,2.0,2.0,3.0,2.0,Low,
+EMP0647,2.0,1.0,2.0,1.0,Low,
+EMP0648,4.0,4.0,4.0,5.0,High,
+EMP0649,4.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0650,4.0,3.0,3.0,2.0,Low,Terrible management.
+EMP0651,4.0,3.0,3.0,4.0,High,Great place to work!
+EMP0652,3.0,3.0,4.0,3.0,Medium,Average experience.
+EMP0653,1.0,4.0,5.0,3.0,Medium,
+EMP0654,3.0,3.0,4.0,2.0,Low,Overworked and underpaid.
+EMP0655,2.0,4.0,5.0,4.0,High,Great place to work!
+EMP0656,4.0,1.0,3.0,2.0,Low,
+EMP0657,4.0,3.0,2.0,3.0,Medium,
+EMP0658,5.0,3.0,3.0,4.0,High,Great place to work!
+EMP0659,2.0,4.0,3.0,3.0,Medium,It's okay.
+EMP0660,4.0,3.0,2.0,3.0,Medium,Could be better.
+EMP0661,4.0,5.0,3.0,3.0,Medium,Could be better.
+EMP0662,5.0,2.0,4.0,3.0,Medium,Average experience.
+EMP0663,3.0,4.0,4.0,4.0,High,Great place to work!
+EMP0664,5.0,4.0,4.0,4.0,High,Love my team.
+EMP0665,2.0,5.0,4.0,4.0,High,Great place to work!
+EMP0666,3.0,3.0,3.0,3.0,Medium,
+EMP0667,3.0,,3.0,4.0,High,Love my team.
+EMP0668,4.0,2.0,2.0,2.0,Low,
+EMP0669,,,5.0,3.0,Medium,
+EMP0670,4.0,5.0,3.0,5.0,High,
+EMP0671,5.0,4.0,3.0,4.0,High,Good benefits.
+EMP0672,4.0,5.0,2.0,5.0,High,
+EMP0673,4.0,2.0,5.0,5.0,High,Good benefits.
+EMP0674,,,2.0,2.0,Low,Overworked and underpaid.
+EMP0675,1.0,5.0,3.0,3.0,Medium,It's okay.
+EMP0676,5.0,4.0,4.0,3.0,Medium,Could be better.
+EMP0677,4.0,4.0,4.0,4.0,High,Love my team.
+EMP0678,3.0,4.0,4.0,4.0,High,Good benefits.
+EMP0679,3.0,2.0,5.0,3.0,Medium,It's okay.
+EMP0680,1.0,5.0,4.0,3.0,Medium,Could be better.
+EMP0681,2.0,3.0,2.0,1.0,Low,Terrible management.
+EMP0682,5.0,,3.0,4.0,High,Love my team.
+EMP0683,2.0,,4.0,3.0,Medium,It's okay.
+EMP0684,2.0,,5.0,3.0,Medium,Could be better.
+EMP0685,5.0,5.0,2.0,5.0,High,Great place to work!
+EMP0686,3.0,3.0,5.0,3.0,Medium,
+EMP0687,1.0,5.0,3.0,3.0,Medium,
+EMP0688,4.0,4.0,4.0,4.0,High,
+EMP0689,4.0,2.0,3.0,3.0,Medium,Average experience.
+EMP0690,5.0,5.0,2.0,4.0,High,Great place to work!
+EMP0691,2.0,3.0,4.0,3.0,Medium,Could be better.
+EMP0692,3.0,4.0,4.0,4.0,High,Good benefits.
+EMP0693,3.0,4.0,4.0,3.0,Medium,Average experience.
+EMP0694,4.0,2.0,3.0,3.0,Medium,
+EMP0695,4.0,4.0,2.0,4.0,High,Great place to work!
+EMP0696,1.0,5.0,1.0,2.0,Low,Terrible management.
+EMP0697,4.0,4.0,4.0,5.0,High,Good benefits.
+EMP0698,4.0,4.0,4.0,4.0,High,Love my team.
+EMP0699,4.0,5.0,2.0,4.0,High,
+EMP0700,2.0,4.0,3.0,3.0,Medium,It's okay.
+EMP0701,1.0,4.0,3.0,3.0,Medium,Could be better.
+EMP0702,5.0,3.0,1.0,4.0,High,Love my team.
+EMP0703,2.0,4.0,2.0,2.0,Low,No work life balance.
+EMP0704,4.0,5.0,2.0,5.0,High,Love my team.
+EMP0705,3.0,3.0,3.0,3.0,Medium,It's okay.
+EMP0706,3.0,5.0,2.0,4.0,High,Great place to work!
+EMP0707,3.0,4.0,1.0,3.0,Medium,Could be better.
+EMP0708,5.0,3.0,5.0,4.0,High,Good benefits.
+EMP0709,3.0,5.0,5.0,4.0,High,Good benefits.
+EMP0710,3.0,4.0,2.0,3.0,Medium,
+EMP0711,3.0,5.0,4.0,5.0,High,Great place to work!
+EMP0712,4.0,,4.0,3.0,Medium,
+EMP0713,2.0,4.0,5.0,4.0,High,Good benefits.
+EMP0714,2.0,4.0,2.0,3.0,Medium,
+EMP0715,1.0,4.0,5.0,3.0,Medium,Average experience.
+EMP0716,3.0,2.0,3.0,3.0,Medium,
+EMP0717,4.0,3.0,2.0,3.0,Medium,
+EMP0718,4.0,5.0,4.0,5.0,High,Great place to work!
+EMP0719,3.0,4.0,5.0,2.0,Low,Overworked and underpaid.
+EMP0720,3.0,3.0,5.0,3.0,Medium,
+EMP0721,,2.0,2.0,2.0,Low,No work life balance.
+EMP0722,4.0,3.0,4.0,3.0,Medium,Average experience.
+EMP0723,3.0,2.0,3.0,2.0,Low,Overworked and underpaid.
+EMP0724,5.0,4.0,4.0,5.0,High,Great place to work!
+EMP0725,3.0,3.0,1.0,3.0,Medium,Could be better.
+EMP0726,4.0,3.0,2.0,3.0,Medium,It's okay.
+EMP0727,4.0,4.0,2.0,3.0,Medium,Average experience.
+EMP0728,4.0,4.0,3.0,4.0,High,Great place to work!
+EMP0729,3.0,5.0,2.0,4.0,High,Love my team.
+EMP0730,,2.0,4.0,4.0,High,
+EMP0731,1.0,5.0,4.0,4.0,High,
+EMP0732,4.0,5.0,4.0,4.0,High,Good benefits.
+EMP0733,3.0,3.0,5.0,3.0,Medium,Could be better.
+EMP0734,2.0,4.0,4.0,3.0,Medium,
+EMP0735,1.0,3.0,2.0,2.0,Low,
+EMP0736,3.0,4.0,5.0,4.0,High,Great place to work!
+EMP0737,4.0,5.0,2.0,4.0,High,
+EMP0738,3.0,4.0,4.0,4.0,High,Good benefits.
+EMP0739,1.0,4.0,5.0,3.0,Medium,
+EMP0740,2.0,3.0,4.0,3.0,Medium,Average experience.
+EMP0741,3.0,2.0,1.0,2.0,Low,No work life balance.
+EMP0742,1.0,4.0,2.0,2.0,Low,Overworked and underpaid.
+EMP0743,2.0,5.0,5.0,3.0,Medium,Could be better.
+EMP0744,1.0,2.0,3.0,1.0,Low,No work life balance.
+EMP0745,5.0,3.0,3.0,3.0,Medium,
+EMP0746,3.0,4.0,4.0,4.0,High,
+EMP0747,1.0,,4.0,2.0,Low,No work life balance.
+EMP0748,3.0,3.0,4.0,3.0,Medium,
+EMP0749,4.0,3.0,3.0,4.0,High,Great place to work!
+EMP0750,2.0,2.0,3.0,2.0,Low,
+EMP0751,4.0,3.0,4.0,3.0,Medium,It's okay.
+EMP0752,2.0,5.0,4.0,4.0,High,Good benefits.
+EMP0753,5.0,2.0,3.0,4.0,High,Good benefits.
+EMP0754,2.0,2.0,4.0,2.0,Low,No work life balance.
+EMP0755,4.0,3.0,3.0,3.0,Medium,It's okay.
+EMP0756,4.0,5.0,2.0,5.0,High,
+EMP0757,2.0,4.0,2.0,3.0,Medium,It's okay.
+EMP0758,2.0,3.0,2.0,1.0,Low,
+EMP0759,2.0,4.0,3.0,2.0,Low,
+EMP0760,4.0,2.0,5.0,3.0,Medium,It's okay.
+EMP0761,5.0,4.0,2.0,3.0,Medium,Could be better.
+EMP0762,3.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0763,3.0,3.0,2.0,3.0,Medium,
+EMP0764,4.0,5.0,3.0,5.0,High,
+EMP0765,3.0,3.0,1.0,2.0,Low,Overworked and underpaid.
+EMP0766,2.0,5.0,3.0,4.0,High,Love my team.
+EMP0767,5.0,4.0,3.0,5.0,High,Good benefits.
+EMP0768,5.0,3.0,4.0,5.0,High,Love my team.
+EMP0769,3.0,4.0,3.0,4.0,High,Good benefits.
+EMP0770,3.0,4.0,2.0,2.0,Low,
+EMP0771,2.0,5.0,5.0,4.0,High,
+EMP0772,4.0,3.0,3.0,4.0,High,Great place to work!
+EMP0773,5.0,3.0,3.0,4.0,High,Great place to work!
+EMP0774,2.0,5.0,3.0,4.0,High,Love my team.
+EMP0775,3.0,3.0,3.0,3.0,Medium,Could be better.
+EMP0776,3.0,5.0,3.0,4.0,High,Good benefits.
+EMP0777,2.0,5.0,4.0,4.0,High,Great place to work!
+EMP0778,4.0,3.0,1.0,3.0,Medium,
+EMP0779,4.0,4.0,3.0,3.0,Medium,It's okay.
+EMP0780,1.0,3.0,3.0,2.0,Low,Terrible management.
+EMP0781,1.0,5.0,4.0,4.0,High,Great place to work!
+EMP0782,1.0,4.0,5.0,3.0,Medium,
+EMP0783,,4.0,2.0,4.0,High,Great place to work!
+EMP0784,2.0,3.0,3.0,2.0,Low,Terrible management.
+EMP0785,2.0,2.0,3.0,3.0,Medium,
+EMP0786,,4.0,2.0,4.0,High,Good benefits.
+EMP0787,2.0,2.0,3.0,2.0,Low,No work life balance.
+EMP0788,2.0,3.0,4.0,3.0,Medium,
+EMP0789,4.0,5.0,2.0,4.0,High,
+EMP0790,3.0,4.0,4.0,4.0,High,
+EMP0791,2.0,5.0,1.0,3.0,Medium,Could be better.
+EMP0792,4.0,5.0,3.0,5.0,High,
+EMP0793,2.0,3.0,3.0,3.0,Medium,Could be better.
+EMP0794,1.0,4.0,5.0,4.0,High,
+EMP0795,3.0,4.0,3.0,3.0,Medium,Could be better.
+EMP0796,5.0,2.0,1.0,2.0,Low,Terrible management.
+EMP0797,4.0,3.0,1.0,3.0,Medium,It's okay.
+EMP0798,2.0,3.0,3.0,2.0,Low,No work life balance.
+EMP0799,2.0,2.0,4.0,2.0,Low,
+EMP0800,3.0,4.0,4.0,3.0,Medium,Average experience.
+EMP0801,4.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0802,4.0,2.0,5.0,3.0,Medium,It's okay.
+EMP0803,2.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0804,2.0,5.0,4.0,3.0,Medium,Average experience.
+EMP0805,2.0,4.0,1.0,3.0,Medium,
+EMP0806,1.0,3.0,2.0,2.0,Low,Terrible management.
+EMP0807,4.0,4.0,1.0,3.0,Medium,
+EMP0808,3.0,4.0,3.0,3.0,Medium,
+EMP0809,2.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0810,2.0,3.0,3.0,2.0,Low,No work life balance.
+EMP0811,,4.0,3.0,2.0,Low,
+EMP0812,2.0,5.0,2.0,3.0,Medium,
+EMP0813,3.0,3.0,3.0,3.0,Medium,Average experience.
+EMP0814,5.0,5.0,1.0,5.0,High,Love my team.
+EMP0815,3.0,3.0,5.0,3.0,Medium,Could be better.
+EMP0816,2.0,4.0,3.0,3.0,Medium,
+EMP0817,3.0,3.0,3.0,3.0,Medium,Could be better.
+EMP0818,3.0,4.0,5.0,4.0,High,
+EMP0819,3.0,2.0,2.0,3.0,Medium,It's okay.
+EMP0820,,3.0,2.0,1.0,Low,No work life balance.
+EMP0821,5.0,3.0,2.0,4.0,High,
+EMP0822,,4.0,3.0,5.0,High,
+EMP0823,4.0,5.0,4.0,5.0,High,
+EMP0824,2.0,4.0,4.0,4.0,High,Love my team.
+EMP0825,1.0,1.0,5.0,1.0,Low,
+EMP0826,3.0,5.0,1.0,3.0,Medium,It's okay.
+EMP0827,3.0,4.0,4.0,4.0,High,Love my team.
+EMP0828,2.0,3.0,3.0,1.0,Low,No work life balance.
+EMP0829,5.0,4.0,2.0,3.0,Medium,It's okay.
+EMP0830,3.0,4.0,2.0,3.0,Medium,
+EMP0831,4.0,3.0,2.0,4.0,High,Great place to work!
+EMP0832,1.0,4.0,5.0,3.0,Medium,
+EMP0833,5.0,3.0,4.0,4.0,High,Great place to work!
+EMP0834,3.0,3.0,3.0,3.0,Medium,Could be better.
+EMP0835,4.0,3.0,5.0,4.0,High,
+EMP0836,3.0,2.0,1.0,3.0,Medium,Could be better.
+EMP0837,4.0,4.0,2.0,4.0,High,Great place to work!
+EMP0838,1.0,4.0,1.0,2.0,Low,
+EMP0839,1.0,4.0,2.0,2.0,Low,No work life balance.
+EMP0840,4.0,5.0,3.0,5.0,High,Good benefits.
+EMP0841,3.0,4.0,3.0,3.0,Medium,
+EMP0842,2.0,3.0,3.0,3.0,Medium,It's okay.
+EMP0843,5.0,5.0,2.0,4.0,High,Good benefits.
+EMP0844,2.0,,4.0,2.0,Low,
+EMP0845,4.0,3.0,3.0,4.0,High,Good benefits.
+EMP0846,,3.0,4.0,3.0,Medium,
+EMP0847,5.0,5.0,1.0,4.0,High,Great place to work!
+EMP0848,3.0,5.0,4.0,4.0,High,Great place to work!
+EMP0849,,,2.0,2.0,Low,Terrible management.
+EMP0850,2.0,5.0,3.0,3.0,Medium,Average experience.
+EMP0851,4.0,3.0,4.0,4.0,High,Love my team.
+EMP0852,3.0,4.0,3.0,4.0,High,Great place to work!
+EMP0853,4.0,4.0,2.0,4.0,High,
+EMP0854,1.0,5.0,3.0,3.0,Medium,It's okay.
+EMP0855,4.0,4.0,1.0,4.0,High,Great place to work!
+EMP0856,4.0,3.0,5.0,3.0,Medium,
+EMP0857,3.0,,3.0,3.0,Medium,Could be better.
+EMP0858,2.0,5.0,5.0,3.0,Medium,Average experience.
+EMP0859,3.0,3.0,3.0,4.0,High,Great place to work!
+EMP0860,3.0,4.0,3.0,3.0,Medium,It's okay.
+EMP0861,5.0,3.0,2.0,4.0,High,Good benefits.
+EMP0862,1.0,1.0,4.0,1.0,Low,Overworked and underpaid.
+EMP0863,1.0,4.0,2.0,3.0,Medium,Average experience.
+EMP0864,,4.0,4.0,3.0,Medium,Average experience.
+EMP0865,4.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0866,1.0,2.0,1.0,2.0,Low,
+EMP0867,2.0,3.0,3.0,2.0,Low,Terrible management.
+EMP0868,3.0,2.0,2.0,2.0,Low,Terrible management.
+EMP0869,3.0,5.0,3.0,3.0,Medium,
+EMP0870,3.0,3.0,2.0,2.0,Low,Terrible management.
+EMP0871,4.0,5.0,4.0,4.0,High,Love my team.
+EMP0872,4.0,5.0,3.0,3.0,Medium,Could be better.
+EMP0873,3.0,3.0,3.0,2.0,Low,Overworked and underpaid.
+EMP0874,4.0,3.0,4.0,4.0,High,
+EMP0875,4.0,4.0,4.0,4.0,High,Love my team.
+EMP0876,5.0,3.0,3.0,5.0,High,
+EMP0877,4.0,4.0,2.0,5.0,High,Love my team.
+EMP0878,2.0,3.0,1.0,2.0,Low,Terrible management.
+EMP0879,4.0,2.0,2.0,3.0,Medium,
+EMP0880,5.0,2.0,2.0,4.0,High,Good benefits.
+EMP0881,4.0,4.0,3.0,4.0,High,
+EMP0882,1.0,3.0,3.0,1.0,Low,No work life balance.
+EMP0883,5.0,3.0,4.0,4.0,High,Great place to work!
+EMP0884,4.0,4.0,2.0,4.0,High,
+EMP0885,4.0,5.0,3.0,4.0,High,Good benefits.
+EMP0886,2.0,4.0,5.0,4.0,High,Love my team.
+EMP0887,2.0,3.0,4.0,2.0,Low,Overworked and underpaid.
+EMP0888,4.0,4.0,3.0,3.0,Medium,
+EMP0889,,2.0,2.0,3.0,Medium,Average experience.
+EMP0890,3.0,4.0,2.0,3.0,Medium,Average experience.
+EMP0891,4.0,4.0,2.0,3.0,Medium,
+EMP0892,5.0,4.0,3.0,5.0,High,Good benefits.
+EMP0893,4.0,2.0,4.0,2.0,Low,
+EMP0894,4.0,3.0,3.0,3.0,Medium,Average experience.
+EMP0895,2.0,3.0,2.0,2.0,Low,Terrible management.
+EMP0896,3.0,4.0,5.0,3.0,Medium,
+EMP0897,3.0,4.0,4.0,3.0,Medium,
+EMP0898,3.0,,2.0,5.0,High,Great place to work!
+EMP0899,3.0,3.0,3.0,3.0,Medium,Could be better.
+EMP0900,2.0,3.0,3.0,4.0,High,
+EMP0901,3.0,,5.0,4.0,High,Good benefits.
+EMP0902,3.0,4.0,2.0,3.0,Medium,Average experience.
+EMP0903,1.0,5.0,4.0,3.0,Medium,Average experience.
+EMP0904,2.0,4.0,5.0,5.0,High,Great place to work!
+EMP0905,2.0,3.0,2.0,2.0,Low,
+EMP0906,3.0,2.0,3.0,2.0,Low,No work life balance.
+EMP0907,4.0,2.0,2.0,2.0,Low,Overworked and underpaid.
+EMP0908,1.0,4.0,3.0,3.0,Medium,It's okay.
+EMP0909,5.0,5.0,3.0,4.0,High,
+EMP0910,4.0,5.0,4.0,4.0,High,Good benefits.
+EMP0911,2.0,5.0,5.0,5.0,High,Love my team.
+EMP0912,5.0,5.0,2.0,4.0,High,Good benefits.
+EMP0913,3.0,3.0,1.0,2.0,Low,Terrible management.
+EMP0914,2.0,3.0,3.0,2.0,Low,Terrible management.
+EMP0915,4.0,5.0,4.0,5.0,High,Good benefits.
+EMP0916,3.0,4.0,3.0,3.0,Medium,Could be better.
+EMP0917,3.0,4.0,3.0,4.0,High,Great place to work!
+EMP0918,3.0,4.0,3.0,4.0,High,Great place to work!
+EMP0919,3.0,4.0,5.0,4.0,High,Good benefits.
+EMP0920,,5.0,4.0,4.0,High,
+EMP0921,4.0,5.0,3.0,5.0,High,Great place to work!
+EMP0922,2.0,4.0,3.0,4.0,High,Good benefits.
+EMP0923,,5.0,3.0,3.0,Medium,Could be better.
+EMP0924,,4.0,5.0,3.0,Medium,It's okay.
+EMP0925,2.0,3.0,3.0,2.0,Low,No work life balance.
+EMP0926,1.0,5.0,3.0,3.0,Medium,Average experience.
+EMP0927,5.0,2.0,3.0,4.0,High,
+EMP0928,3.0,5.0,5.0,4.0,High,Love my team.
+EMP0929,1.0,3.0,5.0,2.0,Low,Terrible management.
+EMP0930,1.0,4.0,4.0,2.0,Low,Terrible management.
+EMP0931,,3.0,3.0,3.0,Medium,Average experience.
+EMP0932,3.0,,3.0,4.0,High,Good benefits.
+EMP0933,2.0,4.0,1.0,2.0,Low,Terrible management.
+EMP0934,3.0,2.0,4.0,3.0,Medium,Average experience.
+EMP0935,5.0,4.0,3.0,3.0,Medium,
+EMP0936,4.0,3.0,4.0,4.0,High,Good benefits.
+EMP0937,3.0,5.0,2.0,4.0,High,Good benefits.
+EMP0938,2.0,4.0,3.0,3.0,Medium,It's okay.
+EMP0939,3.0,4.0,3.0,3.0,Medium,
+EMP0940,1.0,3.0,4.0,2.0,Low,Overworked and underpaid.
+EMP0941,4.0,3.0,3.0,3.0,Medium,Could be better.
+EMP0942,4.0,3.0,5.0,3.0,Medium,Could be better.
+EMP0943,3.0,,4.0,5.0,High,
+EMP0944,5.0,5.0,2.0,4.0,High,Good benefits.
+EMP0945,4.0,3.0,3.0,3.0,Medium,It's okay.
+EMP0946,3.0,5.0,2.0,4.0,High,
+EMP0947,3.0,2.0,1.0,4.0,High,Great place to work!
+EMP0948,3.0,3.0,5.0,3.0,Medium,Average experience.
+EMP0949,5.0,3.0,4.0,4.0,High,Great place to work!
+EMP0950,3.0,2.0,4.0,2.0,Low,
+EMP0951,3.0,2.0,3.0,2.0,Low,No work life balance.
+EMP0952,1.0,4.0,2.0,2.0,Low,No work life balance.
+EMP0953,3.0,4.0,3.0,3.0,Medium,
+EMP0954,2.0,4.0,4.0,3.0,Medium,Average experience.
+EMP0955,2.0,4.0,2.0,2.0,Low,Overworked and underpaid.
+EMP0956,3.0,4.0,1.0,3.0,Medium,Could be better.
+EMP0957,3.0,4.0,3.0,3.0,Medium,
+EMP0958,3.0,,3.0,4.0,High,Great place to work!
+EMP0959,5.0,3.0,3.0,4.0,High,Good benefits.
+EMP0960,3.0,5.0,4.0,4.0,High,Love my team.
+EMP0961,5.0,3.0,4.0,4.0,High,Great place to work!
+EMP0962,4.0,3.0,4.0,3.0,Medium,
+EMP0963,4.0,4.0,5.0,4.0,High,Good benefits.
+EMP0964,3.0,3.0,1.0,2.0,Low,
+EMP0965,3.0,3.0,4.0,3.0,Medium,It's okay.
+EMP0966,2.0,4.0,4.0,2.0,Low,Terrible management.
+EMP0967,5.0,4.0,2.0,5.0,High,Great place to work!
+EMP0968,1.0,3.0,1.0,1.0,Low,Overworked and underpaid.
+EMP0969,2.0,3.0,2.0,3.0,Medium,Average experience.
+EMP0970,3.0,,2.0,4.0,High,
+EMP0971,1.0,4.0,4.0,2.0,Low,Overworked and underpaid.
+EMP0972,,5.0,2.0,4.0,High,Great place to work!
+EMP0973,3.0,5.0,2.0,5.0,High,Love my team.
+EMP0974,2.0,5.0,2.0,4.0,High,Love my team.
+EMP0975,,2.0,5.0,3.0,Medium,
+EMP0976,5.0,5.0,3.0,5.0,High,
+EMP0977,4.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0978,2.0,3.0,3.0,3.0,Medium,
+EMP0979,3.0,4.0,5.0,3.0,Medium,Could be better.
+EMP0980,4.0,5.0,2.0,3.0,Medium,
+EMP0981,1.0,4.0,5.0,2.0,Low,Overworked and underpaid.
+EMP0982,2.0,3.0,3.0,3.0,Medium,
+EMP0983,5.0,5.0,3.0,4.0,High,
+EMP0984,5.0,3.0,5.0,4.0,High,Good benefits.
+EMP0985,4.0,4.0,2.0,3.0,Medium,It's okay.
+EMP0986,4.0,3.0,3.0,3.0,Medium,Average experience.
+EMP0987,5.0,4.0,2.0,4.0,High,Love my team.
+EMP0988,1.0,5.0,4.0,3.0,Medium,
+EMP0989,4.0,3.0,5.0,4.0,High,
+EMP0990,5.0,5.0,5.0,5.0,High,Love my team.
+EMP0991,4.0,2.0,5.0,4.0,High,Good benefits.
+EMP0992,3.0,3.0,3.0,4.0,High,Great place to work!
+EMP0993,5.0,4.0,3.0,4.0,High,Good benefits.
+EMP0994,3.0,4.0,1.0,3.0,Medium,Average experience.
+EMP0995,1.0,4.0,5.0,2.0,Low,Overworked and underpaid.
+EMP0996,5.0,4.0,4.0,4.0,High,
+EMP0997,2.0,4.0,3.0,3.0,Medium,Average experience.
+EMP0998,3.0,4.0,5.0,4.0,High,Love my team.
+EMP0999,3.0,5.0,2.0,4.0,High,Great place to work!
+EMP1000,3.0,5.0,4.0,3.0,Medium,
